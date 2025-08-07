@@ -1,0 +1,109 @@
+<style>
+  .faq-box {
+    border-left: 5px solid #8400db;
+    background: #f5f6fa;
+    padding: 20px;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 30px;
+  }
+
+  .faq-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  .faq-header img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .faq-subtitle {
+    font-size: 14px;
+    color: #666;
+    margin: 8px 0 16px;
+  }
+
+  .accordion {
+    margin-bottom: 15px;
+    border: none;
+    background: none;
+  }
+
+  .accordion summary {
+    cursor: pointer;
+    font-weight: bold;
+    padding: 10px;
+    background: #e6e8f0;
+    border-radius: 6px;
+  }
+
+  .accordion p, .accordion ul {
+    margin: 0;
+    padding: 10px 15px;
+    background: #fff;
+    border: 1px solid #e6e8f0;
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+  }
+
+  .faq-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .faq-buttons a {
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    color: white;
+  }
+
+  .blue-btn {
+    background-color: #0065ff;
+  }
+
+  .green-btn {
+    background-color: #00c5ff;
+  }
+
+  .back-link {
+    margin-top: 15px;
+    display: inline-block;
+    color: #8400db;
+    text-decoration: underline;
+    font-size: 13px;
+  }
+</style>
+
+<div class="faq-box">
+  <div class="faq-header">
+    <img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png" alt="Ícone Saúde">
+    Assistência Médica (GNDI)
+  </div>
+  <div class="faq-subtitle">
+    Plano de saúde completo com cobertura nacional e ampla rede credenciada.
+  </div>
+
+  <details class="accordion">
+    <summary>Como incluir dependente no plano?</summary>
+    <ul>
+      <li>Acessar o portal do RH</li>
+      <li>Preencher o formulário de inclusão</li>
+      <li>Anexar documentos necessários</li>
+      <li>Aguardar aprovação em até 5 dias úteis</li>
+    </ul>
+  </details>
+
+  <details class="accordion">
+    <summary>Qual meu plano atual?</summary>
+    <p>Você pode consultar seu plano atual através do app GNDI ou no portal do colaborador.</p>
+  </detail
